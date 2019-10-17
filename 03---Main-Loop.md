@@ -1,3 +1,5 @@
+(The main_loop() function is still under development. It is going to be part of the utils.run routines. The tested routines from testing will be included in the main_loop().)
+
 The main loop is basically top level control of the simulation procedure. The user-defined process flow diagram (PFD) will be imported into main loop.
 
 The main loop:
