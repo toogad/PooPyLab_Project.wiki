@@ -32,3 +32,12 @@ ToBeDetermined|Upstream|Downstream|Program).
 The flow data source setting of one process unit may influence its upstream and downstream neighbors. 
 This is done by calling the forward_set_flow() and backward_set_flow() functions in the utils.run 
 library by the main loop.
+
+## get_flow_data_src(self):
+Return the three flow data source tags for inlet/main_outlet/side_outlet.
+
+## assign_initial_guess(self):
+Set the process unit with the initial guess model component state (concentrations) before the integration procedure.
+
+## is_converged(self, limit):
+Return True if the relative difference of the model components between the previous and current simulation rounds is within the given limit. False, otherwise.
