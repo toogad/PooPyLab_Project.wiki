@@ -17,9 +17,6 @@ to return activated sludge (RAS) line, and one sidestream outlet connected to a 
 retention time (SRT). As a result, the flow balance of this splitter is driven by its downstreams. 
         
     Inlet_flow = Mainstream_Outflow + Sidestream_Outflow
-        
-This inlet flow then shall be passed along upstream to the final_clarifier's underflow, so on and so 
-forth. 
 
 In another process, a splitter may receive a flow rate determined by its upstream operation, with its 
 sidestream flow set by the user or program run time. As a result, its flow balance becomes 
