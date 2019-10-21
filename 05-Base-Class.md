@@ -2,14 +2,14 @@ The unit_procs/base.py defines the poopylab_obj class that serves as the base fo
 
 The poopylab_obj is meant to be a quick view of the common interface shared by its derived classes. All the common interface defined here can be virtual. Unique functions and methods to a specific unit process class are added to that class only.
 
-poopylab_obj:
+# poopylab_obj:
     An abstract class serving as the base for splitter, pipe, influent, effluent, WAS, asm_reactor, 
     final_clarifier, etc.
 
-    Functions:
+    ## Functions:
 
 
-    set_flow_data_src(self, branch, flow_data_src): 
+    ### set_flow_data_src(self, branch, flow_data_src): 
 
         Set the flow data source of the specified branch for the flow balance calculations. For instance, a 
         splitter has one inlet connected to the underflow of a final_clarifier, one mainstream outlet connected 
