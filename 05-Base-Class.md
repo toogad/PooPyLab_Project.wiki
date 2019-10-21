@@ -41,3 +41,15 @@ Set the process unit with the initial guess model component state (concentration
 
 ## is_converged(self, limit):
 Return True if the relative difference of the model components between the previous and current simulation rounds is within the given limit. False, otherwise.
+
+## get_type(self):
+Return the type of process unit of self: Splitter, Pipe, ASMReactor, Influent, Effluent, WAS, etc.
+
+## has_sidestream(self):
+Return True if the process unit has a sidestream. False otherwise.
+In fact, the splitter class is the first generation of inheritance from poopylab_obj. Therefore, all process units have a "sidestream". However, for classes like pipe, asm_reactor, influent, effluent, and WAS, their sidestream is set to "None" with zero flow.
+
+## add_upstream(self, discharger, branch):
+Add the branch of the discharger to self's inlet{}.
+
+
