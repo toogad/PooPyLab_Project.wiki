@@ -52,4 +52,16 @@ In fact, the splitter class is the first generation of inheritance from poopylab
 ## add_upstream(self, discharger, branch):
 Add the branch of the discharger to self's inlet{}.
 
+## has_discharger(self):
+Return True if the process unit has been connected with an upstream unit. False otherwise.
+
+## totalize_inflow(self):
+Return the sum of all inlet flows for the process unit.
+
+## blend_inlet_comps(self):
+Based on the current total inlet flow (may or may not be updated), calculate the average concentration of each model component. Generally, it is a good idea to call after totalize_inflow().
+
+## update_combined_input(self):
+Wrapper to update both inlet flows and concentrations. It first calls totalize_inflow() and then blend_inlet_comps().
+
 
