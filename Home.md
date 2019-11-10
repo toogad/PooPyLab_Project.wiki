@@ -1,6 +1,6 @@
 Welcome to the PooPyLab_Project wiki!
 
-I thought my code was pretty clear on what the project's purposes, core functions, and its development plan. But two of my cloest friends, one of environmental engineering background, and the other computer science, did not agree. So here is the wiki...LoL
+I thought my code was pretty clear on what the project's purposes, core functions, and its development plan. But two of my closest friends, one of environmental engineering background, and the other computer science, did not agree. So here is the wiki...LoL
 
 PooPyLab is a biological wastewater treatment software that is built upon Activated Sludge Models (ASM 1,2d, & 3) developed by the International Water Association (IWA). Custom-built models will also be supported by the software.
 
