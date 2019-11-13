@@ -1,5 +1,3 @@
-3.  General
-
 Many wastewater treatment plants (WWTPs) consists of primary, secondary, and
 tertiary treatment processes. The unit processes are connected by pipes and/or
 channels. Upstream units discharge their effluent (water) to the receiving
