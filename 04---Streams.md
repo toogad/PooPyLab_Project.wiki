@@ -48,9 +48,8 @@ slowly biodegradable nitrogen, etc.).
 
 4.4 Effluent
 
-An "effluent" is a "pipe" without further downstream (i.e. main outlet ==
-None). An effluent is one of the end points of the WWTP's flows (the other is
-for the final disposal of WAS).
+An "effluent" is a "pipe" that is one of the end points of the WWTP's flow
+(i.e. main outlet == None).
 
 
 4.5 WAS (Waste Activated Sludge)
