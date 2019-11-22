@@ -8,4 +8,4 @@ There are commercial softwares like BioWin (EnviroSim), GPS-X (Hydromantis), and
 
 PooPyLab aims to offer a platform for biological wastewater models related applications and integrating computer programming with environmental science/engineering.
 
-More detailed documentation on individual classes and functions can be found at [here](toogad.github.io/brownbook).
+More detailed documentation on individual classes and functions can be found at [here](toogad.github.io/brownbook/).
