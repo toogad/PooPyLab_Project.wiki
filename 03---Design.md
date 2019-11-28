@@ -42,3 +42,7 @@ like below:
 The above example PFD shows three major categories of unit processes in a WWTP:
 streams, biological reactors, and physical-chemical processes.
 
+The wiki provides some high level thoughts/plans for designing the process unit
+classes. Please refer to the [brownbook](toogad.github.io/brownbook/index.html)
+for details in the implementations of classes, global functions, and other
+components of PooPyLab.

@@ -10,6 +10,7 @@ The key elements used in PooPyLab for defining streams are:
 
     5)  WAS (waste activated sludge)
 
+The definitions of the above can be found in the unit_procs/streams.py.
 
 4.1 Splitters
 
@@ -59,4 +60,8 @@ inventory in the WWTP. A "WAS" is essentially an "effluent". However, a WAS
 unit has the funtionality of calculating its own flow based on the solids
 inventory in the reactors, the solids leaving the WWTP via "effluent", and the
 target solids retention time (SRT) specified by the user.
+
+What makes the WAS class different from the effluent class is that WAS can be
+further connected to a downstream process unit such as a sludge thickener or a
+sludge digester.
 
