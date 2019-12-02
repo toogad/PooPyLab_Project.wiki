@@ -8,7 +8,7 @@ with ASM 1 kinetics. The update coming up will allow for the flexibility of
 modeling the sludge with ASM 2d and 3 for the "asm_reactor". Another quick
 addition to the bioreactor family is an aerobic digester.
 
-The definition of the "asm_reactor" can be found in unit_procs/bio.py.
+The definition of the "asm_reactor" can be found in "unit_procs/bio.py".
 
 Essentially, the "asm_reactor" is a "pipe" with active volume where biological
 reactions happen. An asm_reactor contains a certain quantity of sludge that is

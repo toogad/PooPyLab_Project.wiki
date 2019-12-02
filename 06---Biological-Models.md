@@ -1,5 +1,6 @@
-The "ASM_1" defines the kinetics and stoichiometrics of the Activated Sludge
-Model 1 developed by the IWA based on many experts' work.
+So far the only biological model defined in PooPyLab is the Activated Sludge
+Model 1.  The "ASM_1" class defines the kinetics and stoichiometrics of the
+Activated Sludge Model 1 developed by the IWA based on many experts' work.
 
 Default wastewater temperature is 20C, which is used for all baseline kinetic
 constants. The user will set his/her project kinetics by changing the
