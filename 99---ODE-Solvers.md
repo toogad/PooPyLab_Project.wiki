@@ -31,7 +31,7 @@ the trusted packages were written in FORTRAN and/or C/C++.
 
 I spent much time last year learning the development of ODE solvers, attempted
 making my own Euler, RK4, RKF45, and partitioning the ODE system into "fast"
-and "slow" sections as suggested by the IWA ASM report. The ASM models are
+and "slow" rate sections as suggested by the IWA ASM report. The ASM models are
 stiff. As a result, they are very challenging to get both high convergence rate
 and accuracy. All my efforts were proven slow in convergence due to the
 stability requirement because the methods I tried were mainly good for
@@ -44,7 +44,8 @@ good candidate in the long run.
 
 I haven't had time to work up a solver based on BDF, but will attempt at least
 once for sure. For now, I resorted to using scipy.integrate.solve_ivp() to move
-the project forward. I am reading the works by the ODE experts like Gears and
-hope to build one that is efficient for stiff ODEs.
+the project forward, feeling comfortable choosing the right integration
+sub-routines for the problems. I am reading the works by the ODE experts like
+Gears and hope to build one that is efficient for stiff ODEs.
 
 
