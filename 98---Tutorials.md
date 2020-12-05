@@ -67,45 +67,26 @@ where the definitions of each process unit, including the inlet, outlet, waste s
 ### Fifth, define the PFD (see above) by connecting the process units and specifying flow rates (m3/d), active volumes (m3), bioreactor's dissolved oxygen concentration (mg/L) and temperature (degC):
  
 `def construct():`
-
 `    # make an CMAS plant`
-
 `    inlet.set_downstream_main(p1)`
-
 `    p1.set_downstream_main(ra)`
-
 `    ra.set_downstream_main(p2)`
-
 `    p2.set_downstream_main(fc)`
-
 `    fc.set_downstream_main(p3)`
-    
 `    fc.set_downstream_side(p4)`
-    
 `    p3.set_downstream_main(outlet)`
-
 `    p4.set_downstream_main(splt)`
-
 `    splt.set_downstream_main(RAS)`
-
 `    splt.set_downstream_side(p5)`
-
 `    splt.set_as_SRT_controller(True)`
-
 `    RAS.set_downstream_main(ra)`
-
 `    p5.set_downstream_main(waste)`
-
 `    inlet.set_mainstream_flow(37800)`
-
 `    #splt.set_sidestream_flow(0.0)`
 `    splt.set_mainstream_flow(37800) # i.e. 1.0x influent flow`
-    
 `    ra.set_model_condition(10, 2.0)  # temperature and DO`
 `    ra.set_active_vol(14000)`
-
 `    print("CMAS PFD constructed.")`
-
 `    return wwtp`
  
 Now the CMAS PFD is defined. Save it into CMAS.py .
