@@ -90,5 +90,22 @@ where the definitions of each process unit, including the inlet, outlet, waste s
        print("CMAS PFD constructed.")
        return wwtp
  
-Now the CMAS PFD is defined. Save it into CMAS.py and move onto the 2nd part of the example...
+### Now the CMAS PFD is defined. Save it into CMAS.py and move onto the 2nd part of the example...
 
+## Part 2 of 2 - Running the Steady State Simulation for the PFD Defined in CMAS.py:
+
+The majority of work is done once the PFD is defined. Create a file called CMAS_test.py (or whatever name you prefer), in which include the following:
+
+`from PooPyLab.utils import pfd, run`
+
+In the __main__, the CMAS PFD will need to be imported and constructed:
+
+`if __name__ == '__main__':`
+
+       import CMAS
+       wwtp = CMAS.construct()
+       pfd.check(wwtp)
+       pfd.show(wwtp)
+       run.get_steady_state(wwtp, target_SRT=CMAS.SRT, verbose=False, diagnose=False)
+
+### Save CMAS_test.py. And it can be run in Python3.
