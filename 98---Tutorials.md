@@ -19,29 +19,39 @@ where the definitions of each process unit, including the inlet, outlet, waste s
 First, import all the process units that are needed for the PFD:
 
 `from PooPyLab.unit_procs.streams import splitter, pipe, WAS`
+
 `from PooPyLab.unit_procs.streams import influent, effluent`
+
 `from PooPyLab.unit_procs.bio import asm_reactor`
+
 `from PooPyLab.unit_procs.physchem import final_clarifier`
 
 Second, create the process units needed for the PFD:
 
 `inlet = influent()`
+
 `p1 = pipe()`
 
 `ra = asm_reactor()`
+
 `p2 = pipe()`
 
 `fc = final_clarifier()`
+
 `p3 = pipe()  # to outlet`
+
 `p4 = pipe()  # to splt`
 
 `outlet = effluent()`
 
 `splt = splitter()`
+
 `p5 = pipe()  # to waste`
+
 `RAS = pipe()  # to ra`
 
 `waste = WAS()`
+
 
 Third, place all the process units into a Python list container for the main loop (Part 2 of this Example):
 
@@ -54,14 +64,21 @@ Fourth, define a target sludge retention time (SRT, d) for the steady state simu
 
 `SRT = 10  # day`
 
+
 Fifth, define the PFD (see above) by connecting the process units and specifying flow rates (m3/d), active volumes (m3), bioreactor's dissolved oxygen concentration (mg/L) and temperature (degC):
  
 `def construct():`
+
     `# make an CMAS plant`
+
     `inlet.set_downstream_main(p1)`
+
     `p1.set_downstream_main(ra)`
+
     `ra.set_downstream_main(p2)`
+
     `p2.set_downstream_main(fc)`
+
     `fc.set_downstream_main(p3)`
     `fc.set_downstream_side(p4)`
     `p3.set_downstream_main(outlet)`
