@@ -14,7 +14,8 @@ Let's say the user would like to model the steady state for the following proces
                               |
                               +----------p5---------> waste (WAS)
 
-where the definitions of each process unit, including the inlet, outlet, waste sludge, pipes, splitters, bioreactor, and final clarifier can be found in the sample code below. (splt* is a SRT controlling splitter).
+where the definitions of each process unit, including the inlet, outlet, waste sludge, pipes, splitters, bioreactor,
+and final clarifier can be found in the sample code below. (splt* is a SRT controlling splitter).
 
 ### 1) Import all the process units that are needed for the PFD:
 
@@ -94,7 +95,8 @@ where the definitions of each process unit, including the inlet, outlet, waste s
 
 ## Part 2 of 2 - Running the Steady State Simulation for the PFD Defined in CMAS.py:
 
-The majority of work is done once the PFD is defined. Create a file called CMAS_test.py (or whatever name you prefer), in which include the following:
+The majority of work is done once the PFD is defined. Create a file called CMAS_test.py (or whatever name you prefer),
+in which include the following:
 
 `from PooPyLab.utils import pfd, run`
 
